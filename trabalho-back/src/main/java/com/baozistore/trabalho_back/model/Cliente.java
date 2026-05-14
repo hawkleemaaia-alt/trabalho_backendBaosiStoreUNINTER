@@ -8,11 +8,11 @@ public class Cliente {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id; // [cite: 75]
+    private Long id; 
 
-    private String nome; // [cite: 76]
+    private String nome; 
 
-    private LocalDate clienteDesde; // [cite: 77]
+    private LocalDate clienteDesde; 
 
     // Construtores
     public Cliente() {}
@@ -23,7 +23,7 @@ public class Cliente {
         this.clienteDesde = clienteDesde;
     }
 
-    // Getters e Setters (Obrigatórios para o Spring funcionar)
+    // Getters e Setters 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
     public String getNome() { return nome; }
